@@ -142,3 +142,19 @@ Este documento resume **todo el contexto relevante** para que otro equipo pueda 
   - validar cadencia (15 s y 1 min) + mensajes con promedio.
 
 Si necesitas ayuda para estructurar el “checklist de campo” para Task 24/33, lo preparo en formato de pasos medibles.
+
+---
+
+## 10) Git / GitHub (commit + push)
+- Commit creado (repo inicial): `8f2bc0ca96b2d5a82210627ffec8271b4b436fb6`
+- Se agregó `.gitignore` para evitar incluir `local.properties`, `.gradle/` y outputs `build/`.
+- Se corrigió el `AndroidManifest.xml` para que `lintDebug` pase agregando:
+  - `android.permission.ACCESS_COARSE_LOCATION`
+  - `android.permission.FOREGROUND_SERVICE_LOCATION`
+- Confirmaciones finales:
+  - `./gradlew testDebugUnitTest` → BUILD SUCCESSFUL
+  - `./gradlew lintDebug` → BUILD SUCCESSFUL
+  - `./gradlew assembleDebug` → (OK en el port inicial)
+- Repo público creado y push:
+  - https://github.com/cnavarro-netsup/Android-bici
+
