@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+**/.gradle/
+.local.properties
+local.properties
+*.iml
+*.ipr
+*.iws
+
+# Build outputs
+app/build/
+build/
+dist/
+out/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
